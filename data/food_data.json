@@ -1,0 +1,255 @@
+ {
+
+  "dongmen": {
+
+    "chinese_name": "東門站",
+
+    "foods": [
+
+      {
+
+        "id": 1,
+
+        "name": "永康牛肉麵 (單一推薦)",
+
+        "description": "湯頭濃郁，肉塊厚實，永康商圈必吃名店。",
+
+        "latitude": 25.03290,
+
+        "longitude": 121.52870,
+
+        "image_url": "images/dongmen_1.jpg",
+
+        "video_url": "https://www.youtube.com/watch?v=R9j0qgRkU4A"
+
+      }
+
+    ]
+
+  },
+
+  "cksmemorialhall": {
+
+    "chinese_name": "中正紀念堂站",
+
+    "foods": [
+
+      {
+
+        "id": 1,
+
+        "name": "金峰滷肉飯 (單一推薦)",
+
+        "description": "營業時間長，肥而不膩的招牌滷肉飯。",
+
+        "latitude": 25.03450,
+
+        "longitude": 121.51650,
+
+        "image_url": "images/cksmemorialhall_1.jpg",
+
+        "video_url": "https://www.youtube.com/watch?v=R9j0qgRkU4A"
+
+      }
+
+    ]
+
+  },
+
+  "xiangshan": {
+
+    "chinese_name": "象山站",
+
+    "foods": [
+
+      {
+
+        "id": 1,
+
+        "name": "吳興街傳統早餐",
+
+        "description": "提供古早味蛋餅與熱米漿，適合登山前補充體力。",
+
+        "latitude": 25.03370,
+
+        "longitude": 121.57140,
+
+        "image_url": "images/xiangshan_1.jpg",
+
+        "video_url": "https://www.youtube.com/watch?v=R9j0qgRkU4A"
+
+      }
+
+    ]
+
+  },
+
+  "taipei101": {
+
+    "chinese_name": "台北101/世貿站",
+
+    "foods": [
+
+      {
+
+        "id": 1,
+
+        "name": "鼎泰豐 (101店)",
+
+        "description": "世界知名的連鎖小籠包，觀光客必訪。",
+
+        "latitude": 25.03360,
+
+        "longitude": 121.56510,
+
+        "image_url": "images/taipei101_1.jpg",
+
+        "video_url": "https://www.youtube.com/watch?v=R9j0qgRkU4A"
+
+      }
+
+    ]
+
+  },
+
+  "xinyianhe": {
+
+    "chinese_name": "信義安和站",
+
+    "foods": [
+
+      {
+
+        "id": 1,
+
+        "name": "通化街夜市小吃",
+
+        "description": "夜市入口處的紅花麻辣乾麵，辣得過癮。",
+
+        "latitude": 25.03300,
+
+        "longitude": 121.55100,
+
+        "image_url": "images/xinyianhe_1.jpg",
+
+        "video_url": "https://www.youtube.com/watch?v=R9j0qgRkU4A"
+
+      }
+
+    ]
+
+  },
+
+  "daan": {
+
+    "chinese_name": "大安站",
+
+    "foods": [
+
+      {
+
+        "id": 1,
+
+        "name": "貳樓餐廳 (大安店)",
+
+        "description": "經典美式早午餐，份量大，適合聚餐。",
+
+        "latitude": 25.03780,
+
+        "longitude": 121.54350,
+
+        "image_url": "images/daan_1.jpg",
+
+        "video_url": "https://www.youtube.com/watch?v=R9j0qgRkU4A"
+
+      }
+
+    ]
+
+  },
+
+  "daanforestpark": {
+
+    "chinese_name": "大安森林公園站",
+
+    "foods": [
+
+      {
+
+        "id": 1,
+
+        "name": "師大夜市周邊美食",
+
+        "description": "公園旁的溫州大餛飩，皮薄餡多湯鮮美。",
+
+        "latitude": 25.03050,
+
+        "longitude": 121.53500,
+
+        "image_url": "images/daanforestpark_1.jpg",
+
+        "video_url": "https://www.youtube.com/watch?v=R9j0qgRkU4A"
+
+      }
+
+    ]
+
+  },
+
+  "ntuhospital": {
+
+    "chinese_name": "台大醫院站",
+
+    "foods": [
+
+      {
+
+        "id": 1,
+
+        "name": "明星咖啡館",
+
+        "description": "老字號的俄羅斯風格咖啡館，招牌俄羅斯軟糖。",
+
+        "latitude": 25.04160,
+
+        "longitude": 121.51780,
+
+        "image_url": "images/ntuhospital_1.jpg",
+
+        "video_url": "https://www.youtube.com/watch?v=R9j0qgRkU4A"
+
+      }
+
+    ]
+
+  },
+
+  "taipeimainstation": {
+
+    "chinese_name": "台北車站站",
+
+    "foods": [
+
+      {
+
+        "id": 1,
+
+        "name": "京站時尚廣場美食區",
+
+        "description": "地下街有許多快餐選擇，方便轉乘時用餐。",
+
+        "latitude": 25.04780,
+
+        "longitude": 121.51700,
+
+        "image_url": "images/taipeimainstation_1.jpg",
+
+        "video_url": "https://www.youtube.com/watch?v=R9j0qgRkU4A"
+
+      }
+
+    ]
+
+  }
+
+}
